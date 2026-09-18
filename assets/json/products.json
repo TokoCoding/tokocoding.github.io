@@ -3,26 +3,14 @@
    "message":"Success Get Products",
    "data":[
       {
-         "name":"HutangPiutangQu",
-         "icon":"https://tokocoding.github.io/assets/img/produk/HutangPiutangQu/ic_icon.png",
-         "packageName":"com.tokocoding.hutangpiutangqu",
+         "name":"NeuroQu",
+         "icon":"https://tokocoding.github.io/assets/img/produk/NeuroQu/ic_icon.png",
+         "packageName":"com.tokocoding.neuroqu",
          "availability":[
             {
                "name":"Google Play Store",
                "icon":"https://tokocoding.github.io/assets/img/ic_play_store.png",
-               "url":"https://play.google.com/store/apps/details?id=com.tokocoding.hutangpiutangqu"
-            }
-         ]
-      },
-      {
-         "name":"TugasQu",
-         "icon":"https://tokocoding.github.io/assets/img/produk/TugasQu/ic_icon.png",
-         "packageName":"com.tokocoding.tugasqu",
-         "availability":[
-            {
-               "name":"Google Play Store",
-               "icon":"https://tokocoding.github.io/assets/img/ic_play_store.png",
-               "url":"https://play.google.com/store/apps/details?id=com.tokocoding.tugasqu"
+               "url":"https://play.google.com/store/apps/details?id=com.tokocoding.neuroqu"
             }
          ]
       },
@@ -40,6 +28,30 @@
                "name":"Apple App Store",
                "icon":"https://tokocoding.github.io/assets/img/ic_app_store.png",
                "url":"https://apps.apple.com/app/id3333333333"
+            }
+         ]
+      },
+      {
+         "name":"TugasQu",
+         "icon":"https://tokocoding.github.io/assets/img/produk/TugasQu/ic_icon.png",
+         "packageName":"com.tokocoding.tugasqu",
+         "availability":[
+            {
+               "name":"Google Play Store",
+               "icon":"https://tokocoding.github.io/assets/img/ic_play_store.png",
+               "url":"https://play.google.com/store/apps/details?id=com.tokocoding.tugasqu"
+            }
+         ]
+      },
+      {
+         "name":"HutangPiutangQu",
+         "icon":"https://tokocoding.github.io/assets/img/produk/HutangPiutangQu/ic_icon.png",
+         "packageName":"com.tokocoding.hutangpiutangqu",
+         "availability":[
+            {
+               "name":"Google Play Store",
+               "icon":"https://tokocoding.github.io/assets/img/ic_play_store.png",
+               "url":"https://play.google.com/store/apps/details?id=com.tokocoding.hutangpiutangqu"
             }
          ]
       }
