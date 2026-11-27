@@ -1,0 +1,622 @@
+{
+  "AED": {
+    "kode": "AED",
+    "symbol": "د.إ"
+  },
+  "AFN": {
+    "kode": "AFN",
+    "symbol": "؋"
+  },
+  "ALL": {
+    "kode": "ALL",
+    "symbol": "Lek"
+  },
+  "AMD": {
+    "kode": "AMD",
+    "symbol": "֏"
+  },
+  "AOA": {
+    "kode": "AOA",
+    "symbol": "Kz"
+  },
+  "ARS": {
+    "kode": "ARS",
+    "symbol": "AR$"
+  },
+  "AUD": {
+    "kode": "AUD",
+    "symbol": "A$"
+  },
+  "AWG": {
+    "kode": "AWG",
+    "symbol": "ƒ"
+  },
+  "AZN": {
+    "kode": "AZN",
+    "symbol": "₼"
+  },
+  "BAM": {
+    "kode": "BAM",
+    "symbol": "KM"
+  },
+  "BBD": {
+    "kode": "BBD",
+    "symbol": "Bds$"
+  },
+  "BDT": {
+    "kode": "BDT",
+    "symbol": "৳"
+  },
+  "BHD": {
+    "kode": "BHD",
+    "symbol": "BD"
+  },
+  "BIF": {
+    "kode": "BIF",
+    "symbol": "FBu"
+  },
+  "BMD": {
+    "kode": "BMD",
+    "symbol": "BM$"
+  },
+  "BND": {
+    "kode": "BND",
+    "symbol": "B$"
+  },
+  "BOB": {
+    "kode": "BOB",
+    "symbol": "Bs."
+  },
+  "BRL": {
+    "kode": "BRL",
+    "symbol": "R$"
+  },
+  "BSD": {
+    "kode": "BSD",
+    "symbol": "Bah$"
+  },
+  "BTN": {
+    "kode": "BTN",
+    "symbol": "Nu."
+  },
+  "BWP": {
+    "kode": "BWP",
+    "symbol": "P"
+  },
+  "BYN": {
+    "kode": "BYN",
+    "symbol": "Br"
+  },
+  "BZD": {
+    "kode": "BZD",
+    "symbol": "BZ$"
+  },
+  "CAD": {
+    "kode": "CAD",
+    "symbol": "CA$"
+  },
+  "CDF": {
+    "kode": "CDF",
+    "symbol": "FC"
+  },
+  "CHF": {
+    "kode": "CHF",
+    "symbol": "CHF"
+  },
+  "CLP": {
+    "kode": "CLP",
+    "symbol": "CL$"
+  },
+  "CNY": {
+    "kode": "CNY",
+    "symbol": "CN¥"
+  },
+  "COP": {
+    "kode": "COP",
+    "symbol": "COL$"
+  },
+  "CRC": {
+    "kode": "CRC",
+    "symbol": "₡"
+  },
+  "CUP": {
+    "kode": "CUP",
+    "symbol": "CUP$"
+  },
+  "CVE": {
+    "kode": "CVE",
+    "symbol": "Esc"
+  },
+  "CZK": {
+    "kode": "CZK",
+    "symbol": "Kč"
+  },
+  "DJF": {
+    "kode": "DJF",
+    "symbol": "Fdj"
+  },
+  "DKK": {
+    "kode": "DKK",
+    "symbol": "kr."
+  },
+  "DOP": {
+    "kode": "DOP",
+    "symbol": "RD$"
+  },
+  "DZD": {
+    "kode": "DZD",
+    "symbol": "DA"
+  },
+  "EGP": {
+    "kode": "EGP",
+    "symbol": "E£"
+  },
+  "ERN": {
+    "kode": "ERN",
+    "symbol": "Nfk"
+  },
+  "ETB": {
+    "kode": "ETB",
+    "symbol": "ብር"
+  },
+  "EUR": {
+    "kode": "EUR",
+    "symbol": "€"
+  },
+  "FJD": {
+    "kode": "FJD",
+    "symbol": "FJ$"
+  },
+  "FKP": {
+    "kode": "FKP",
+    "symbol": "FK£"
+  },
+  "GBP": {
+    "kode": "GBP",
+    "symbol": "£"
+  },
+  "GEL": {
+    "kode": "GEL",
+    "symbol": "₾"
+  },
+  "GHS": {
+    "kode": "GHS",
+    "symbol": "GH₵"
+  },
+  "GIP": {
+    "kode": "GIP",
+    "symbol": "GI£"
+  },
+  "GMD": {
+    "kode": "GMD",
+    "symbol": "D"
+  },
+  "GNF": {
+    "kode": "GNF",
+    "symbol": "FG"
+  },
+  "GTQ": {
+    "kode": "GTQ",
+    "symbol": "Q"
+  },
+  "GYD": {
+    "kode": "GYD",
+    "symbol": "G$"
+  },
+  "HKD": {
+    "kode": "HKD",
+    "symbol": "HK$"
+  },
+  "HNL": {
+    "kode": "HNL",
+    "symbol": "L"
+  },
+  "HTG": {
+    "kode": "HTG",
+    "symbol": "G"
+  },
+  "HUF": {
+    "kode": "HUF",
+    "symbol": "Ft"
+  },
+  "IDR": {
+    "kode": "IDR",
+    "symbol": "Rp"
+  },
+  "ILS": {
+    "kode": "ILS",
+    "symbol": "₪"
+  },
+  "INR": {
+    "kode": "INR",
+    "symbol": "₹"
+  },
+  "IQD": {
+    "kode": "IQD",
+    "symbol": "ع.د"
+  },
+  "IRR": {
+    "kode": "IRR",
+    "symbol": "﷼"
+  },
+  "ISK": {
+    "kode": "ISK",
+    "symbol": "Íkr"
+  },
+  "JMD": {
+    "kode": "JMD",
+    "symbol": "J$"
+  },
+  "JOD": {
+    "kode": "JOD",
+    "symbol": "JD"
+  },
+  "JPY": {
+    "kode": "JPY",
+    "symbol": "¥"
+  },
+  "KES": {
+    "kode": "KES",
+    "symbol": "KSh"
+  },
+  "KGS": {
+    "kode": "KGS",
+    "symbol": "с"
+  },
+  "KHR": {
+    "kode": "KHR",
+    "symbol": "៛"
+  },
+  "KMF": {
+    "kode": "KMF",
+    "symbol": "CF"
+  },
+  "KPW": {
+    "kode": "KPW",
+    "symbol": "KP₩"
+  },
+  "KRW": {
+    "kode": "KRW",
+    "symbol": "₩"
+  },
+  "KWD": {
+    "kode": "KWD",
+    "symbol": "KD"
+  },
+  "KYD": {
+    "kode": "KYD",
+    "symbol": "CI$"
+  },
+  "KZT": {
+    "kode": "KZT",
+    "symbol": "₸"
+  },
+  "LAK": {
+    "kode": "LAK",
+    "symbol": "₭"
+  },
+  "LBP": {
+    "kode": "LBP",
+    "symbol": "L£"
+  },
+  "LKR": {
+    "kode": "LKR",
+    "symbol": "Rs"
+  },
+  "LRD": {
+    "kode": "LRD",
+    "symbol": "L$"
+  },
+  "LSL": {
+    "kode": "LSL",
+    "symbol": "M"
+  },
+  "LYD": {
+    "kode": "LYD",
+    "symbol": "LD"
+  },
+  "MAD": {
+    "kode": "MAD",
+    "symbol": "DH"
+  },
+  "MDL": {
+    "kode": "MDL",
+    "symbol": "MDL"
+  },
+  "MGA": {
+    "kode": "MGA",
+    "symbol": "Ar"
+  },
+  "MKD": {
+    "kode": "MKD",
+    "symbol": "ден"
+  },
+  "MMK": {
+    "kode": "MMK",
+    "symbol": "K"
+  },
+  "MNT": {
+    "kode": "MNT",
+    "symbol": "₮"
+  },
+  "MOP": {
+    "kode": "MOP",
+    "symbol": "MOP$"
+  },
+  "MRU": {
+    "kode": "MRU",
+    "symbol": "UM"
+  },
+  "MUR": {
+    "kode": "MUR",
+    "symbol": "₨"
+  },
+  "MVR": {
+    "kode": "MVR",
+    "symbol": "Rf"
+  },
+  "MWK": {
+    "kode": "MWK",
+    "symbol": "MK"
+  },
+  "MXN": {
+    "kode": "MXN",
+    "symbol": "MX$"
+  },
+  "MYR": {
+    "kode": "MYR",
+    "symbol": "RM"
+  },
+  "MZN": {
+    "kode": "MZN",
+    "symbol": "MT"
+  },
+  "NAD": {
+    "kode": "NAD",
+    "symbol": "N$"
+  },
+  "NGN": {
+    "kode": "NGN",
+    "symbol": "₦"
+  },
+  "NIO": {
+    "kode": "NIO",
+    "symbol": "C$"
+  },
+  "NOK": {
+    "kode": "NOK",
+    "symbol": "kr"
+  },
+  "NPR": {
+    "kode": "NPR",
+    "symbol": "रु"
+  },
+  "NZD": {
+    "kode": "NZD",
+    "symbol": "NZ$"
+  },
+  "OMR": {
+    "kode": "OMR",
+    "symbol": "ر.ع."
+  },
+  "PAB": {
+    "kode": "PAB",
+    "symbol": "B/."
+  },
+  "PEN": {
+    "kode": "PEN",
+    "symbol": "S/"
+  },
+  "PGK": {
+    "kode": "PGK",
+    "symbol": "K"
+  },
+  "PHP": {
+    "kode": "PHP",
+    "symbol": "₱"
+  },
+  "PKR": {
+    "kode": "PKR",
+    "symbol": "Rs"
+  },
+  "PLN": {
+    "kode": "PLN",
+    "symbol": "zł"
+  },
+  "PYG": {
+    "kode": "PYG",
+    "symbol": "₲"
+  },
+  "QAR": {
+    "kode": "QAR",
+    "symbol": "QR"
+  },
+  "RON": {
+    "kode": "RON",
+    "symbol": "lei"
+  },
+  "RSD": {
+    "kode": "RSD",
+    "symbol": "din."
+  },
+  "RUB": {
+    "kode": "RUB",
+    "symbol": "₽"
+  },
+  "RWF": {
+    "kode": "RWF",
+    "symbol": "FRw"
+  },
+  "SAR": {
+    "kode": "SAR",
+    "symbol": "ر.س"
+  },
+  "SBD": {
+    "kode": "SBD",
+    "symbol": "SI$"
+  },
+  "SCR": {
+    "kode": "SCR",
+    "symbol": "SR"
+  },
+  "SDG": {
+    "kode": "SDG",
+    "symbol": "ج.س."
+  },
+  "SEK": {
+    "kode": "SEK",
+    "symbol": "kr"
+  },
+  "SGD": {
+    "kode": "SGD",
+    "symbol": "S$"
+  },
+  "SHP": {
+    "kode": "SHP",
+    "symbol": "SH£"
+  },
+  "SLE": {
+    "kode": "SLE",
+    "symbol": "Le"
+  },
+  "SOS": {
+    "kode": "SOS",
+    "symbol": "Sh"
+  },
+  "SRD": {
+    "kode": "SRD",
+    "symbol": "Sr$"
+  },
+  "SSP": {
+    "kode": "SSP",
+    "symbol": "SS£"
+  },
+  "STN": {
+    "kode": "STN",
+    "symbol": "Db"
+  },
+  "SVC": {
+    "kode": "SVC",
+    "symbol": "₡"
+  },
+  "SYP": {
+    "kode": "SYP",
+    "symbol": "£S"
+  },
+  "SZL": {
+    "kode": "SZL",
+    "symbol": "E"
+  },
+  "THB": {
+    "kode": "THB",
+    "symbol": "฿"
+  },
+  "TJS": {
+    "kode": "TJS",
+    "symbol": "SM"
+  },
+  "TMT": {
+    "kode": "TMT",
+    "symbol": "m"
+  },
+  "TND": {
+    "kode": "TND",
+    "symbol": "DT"
+  },
+  "TOP": {
+    "kode": "TOP",
+    "symbol": "T$"
+  },
+  "TRY": {
+    "kode": "TRY",
+    "symbol": "₺"
+  },
+  "TTD": {
+    "kode": "TTD",
+    "symbol": "TT$"
+  },
+  "TWD": {
+    "kode": "TWD",
+    "symbol": "NT$"
+  },
+  "TZS": {
+    "kode": "TZS",
+    "symbol": "TSh"
+  },
+  "UAH": {
+    "kode": "UAH",
+    "symbol": "₴"
+  },
+  "UGX": {
+    "kode": "UGX",
+    "symbol": "USh"
+  },
+  "USD": {
+    "kode": "USD",
+    "symbol": "$"
+  },
+  "UYU": {
+    "kode": "UYU",
+    "symbol": "$U"
+  },
+  "UZS": {
+    "kode": "UZS",
+    "symbol": "soʻm"
+  },
+  "VED": {
+    "kode": "VED",
+    "symbol": "Bs.D"
+  },
+  "VES": {
+    "kode": "VES",
+    "symbol": "Bs.S"
+  },
+  "VND": {
+    "kode": "VND",
+    "symbol": "₫"
+  },
+  "VUV": {
+    "kode": "VUV",
+    "symbol": "VT"
+  },
+  "WST": {
+    "kode": "WST",
+    "symbol": "WS$"
+  },
+  "XAF": {
+    "kode": "XAF",
+    "symbol": "FCFA"
+  },
+  "XCD": {
+    "kode": "XCD",
+    "symbol": "EC$"
+  },
+  "XCG": {
+    "kode": "XCG",
+    "symbol": "Cg"
+  },
+  "XOF": {
+    "kode": "XOF",
+    "symbol": "CFA"
+  },
+  "XPF": {
+    "kode": "XPF",
+    "symbol": "₣"
+  },
+  "YER": {
+    "kode": "YER",
+    "symbol": "YR"
+  },
+  "ZAR": {
+    "kode": "ZAR",
+    "symbol": "R"
+  },
+  "ZMW": {
+    "kode": "ZMW",
+    "symbol": "ZK"
+  },
+  "ZWG": {
+    "kode": "ZWG",
+    "symbol": "ZiG"
+  }
+}
