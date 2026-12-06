@@ -1,0 +1,152 @@
+:root {
+    --cs-primary: #FFFFFF;
+    --cs-secondary: #297FB8;
+    --cs-accent: #E2574C;
+}
+
+body {
+    background-color: var(--cs-primary);
+}
+
+.cs-hero {
+    padding: 72px 0 56px;
+    background-color: var(--cs-primary);
+    overflow: hidden;
+}
+
+.cs-fade {
+    animation: cs-fade-up 0.8s ease both;
+}
+
+.cs-fade-delay {
+    animation-delay: 0.2s;
+}
+
+.cs-title {
+    margin: 0 0 16px;
+    color: var(--cs-secondary);
+    font-family: "Poppins", sans-serif;
+    font-size: clamp(2.75rem, 8vw, 4.75rem);
+    font-weight: 700;
+    line-height: 1.1;
+    text-align: center;
+}
+
+.cs-title span {
+    color: var(--cs-accent);
+}
+
+.cs-anim {
+    max-width: 420px;
+    margin: 0 auto;
+}
+
+.cs-anim svg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.cs-phone {
+    animation: cs-float 4s ease-in-out infinite;
+}
+
+.cs-gear-a,
+.cs-gear-b,
+.cs-star,
+.cs-new {
+    transform-box: fill-box;
+    transform-origin: center;
+}
+
+.cs-gear-a {
+    animation: cs-spin 8s linear infinite;
+}
+
+.cs-gear-b {
+    animation: cs-spin 6s linear infinite reverse;
+}
+
+.cs-fill {
+    transform-box: fill-box;
+    transform-origin: 0 50%;
+    animation: cs-load 3.5s ease-in-out infinite;
+}
+
+.cs-dot {
+    animation: cs-blink 1.2s ease-in-out infinite;
+}
+
+.cs-dot:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.cs-dot:nth-child(3) {
+    animation-delay: 0.4s;
+}
+
+.cs-star {
+    animation: cs-twinkle 2.4s ease-in-out infinite;
+}
+
+.cs-new {
+    animation: cs-pulse 1.8s ease-in-out infinite;
+}
+
+@keyframes cs-fade-up {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes cs-float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+@keyframes cs-spin {
+    to { transform: rotate(360deg); }
+}
+
+@keyframes cs-load {
+    0% { transform: scaleX(0); }
+    75%, 100% { transform: scaleX(1); }
+}
+
+@keyframes cs-blink {
+    0%, 100% { opacity: 0.25; }
+    50% { opacity: 1; }
+}
+
+@keyframes cs-twinkle {
+    0%, 100% { transform: scale(0.4); opacity: 0.3; }
+    50% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes cs-pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.15); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .cs-fade,
+    .cs-anim * {
+    animation: none !important;
+    }
+
+    .cs-fill {
+    transform: scaleX(0.7);
+    }
+}
+
+#support .btn-outline-primary {
+    color: var(--cs-secondary);
+    border-color: var(--cs-secondary);
+}
+
+#support .btn-outline-primary:hover,
+#support .btn-outline-primary:focus,
+#support .btn-outline-primary:active {
+    color: var(--cs-primary);
+    background-color: var(--cs-secondary);
+    border-color: var(--cs-secondary);
+}
