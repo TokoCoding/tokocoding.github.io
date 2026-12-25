@@ -1,0 +1,154 @@
+:root {
+    --pd-background: #F5F8FA;
+    --pd-surface: #FFFFFF;
+    --pd-title: #2F3942;
+    --pd-text: #55616D;
+    --pd-border: #DDE5EC;
+    --pd-blue: #1F6A9C;
+    --pd-blue-hover: #17557E;
+}
+
+body {
+    background-color: var(--pd-background);
+}
+
+.pd-page {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 16px;
+}
+
+.pd-media,
+.pd-info {
+    padding: 16px;
+    border: 1px solid var(--pd-border);
+    border-radius: 16px;
+    background-color: var(--pd-surface);
+}
+
+.pd-banner {
+    border-radius: 12px;
+}
+
+.pd-subtitle {
+    margin: 20px 0 12px;
+    color: var(--pd-title);
+    font-size: 1.125rem;
+    font-weight: 700;
+}
+
+.pd-snapshots {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 38%;
+    gap: 12px;
+    margin: 0 -16px;
+    padding: 0 16px 4px;
+    overflow-x: auto;
+    scroll-padding: 0 16px;
+    scroll-snap-type: x proximity;
+    list-style: none;
+}
+
+.pd-snapshots > li {
+    scroll-snap-align: start;
+}
+
+.pd-snapshot {
+    border: 1px solid var(--pd-border);
+    border-radius: 12px;
+}
+
+.pd-name {
+    margin: 0 0 8px;
+    color: var(--pd-title);
+    font-size: 1.375rem;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.pd-desc {
+    margin: 0 0 24px;
+    color: var(--pd-text);
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.pd-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 44px;
+    padding: 8px 12px;
+    border: 1px solid var(--pd-blue);
+    border-radius: 10px;
+    background-color: var(--pd-surface);
+    color: var(--pd-blue);
+    font-size: 0.9375rem;
+    font-weight: 600;
+    line-height: 1.2;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.pd-button + .pd-button {
+    margin-top: 10px;
+}
+
+.pd-button:hover,
+.pd-button:focus-visible,
+.pd-button-primary {
+    background-color: var(--pd-blue);
+    color: #FFFFFF;
+}
+
+.pd-button-primary:hover,
+.pd-button-primary:focus-visible {
+    background-color: var(--pd-blue-hover);
+}
+
+.pd-button:focus-visible {
+    outline: 2px solid var(--pd-blue);
+    outline-offset: 2px;
+}
+
+.pd-stores {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin-top: 24px;
+    padding-top: 24px;
+    border-top: 1px solid var(--pd-border);
+}
+
+@media (min-width: 576px) {
+    .pd-snapshots {
+        grid-auto-columns: minmax(0, 1fr);
+        margin: 0;
+        padding: 0;
+        overflow-x: visible;
+    }
+}
+
+@media (min-width: 992px) {
+    .pd-page {
+        grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+        align-items: start;
+        gap: 24px;
+        max-width: 1200px;
+        padding: 32px;
+    }
+
+    .pd-media,
+    .pd-info {
+        padding: 24px;
+    }
+
+    .pd-info {
+        position: sticky;
+        top: 32px;
+    }
+}

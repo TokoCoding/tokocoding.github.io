@@ -1,0 +1,127 @@
+.im-frame {
+    position: relative;
+    overflow: hidden;
+    margin: 0;
+}
+
+.im-frame > img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.im-trigger {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 0;
+    border: 0;
+    background-color: rgba(20, 32, 43, 0.45);
+    cursor: pointer;
+    opacity: 0;
+    transition: opacity 0.2s;
+}
+
+.im-trigger:hover,
+.im-trigger:focus-visible {
+    opacity: 1;
+}
+
+.im-trigger:focus-visible {
+    outline: 3px solid #FFFFFF;
+    outline-offset: -6px;
+}
+
+.im-eye {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background-color: #FFFFFF;
+    color: #1F6A9C;
+    font-size: 1.25rem;
+    line-height: 1;
+}
+
+@media (hover: none) {
+    .im-trigger {
+        align-items: flex-end;
+        justify-content: flex-end;
+        padding: 6px;
+        background-color: transparent;
+        opacity: 1;
+    }
+
+    .im-eye {
+        width: 32px;
+        height: 32px;
+        font-size: 1rem;
+        box-shadow: 0 1px 6px rgba(20, 32, 43, 0.35);
+    }
+}
+
+.im-locked {
+    overflow: hidden;
+}
+
+.im-modal {
+    width: 100vw;
+    max-width: none;
+    height: 100vh;
+    height: 100dvh;
+    max-height: none;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    overflow: hidden;
+    background-color: rgba(12, 18, 24, 0.95);
+}
+
+.im-modal[open] {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.im-modal::backdrop {
+    background-color: transparent;
+}
+
+.im-modal-image {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.im-modal-close {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 50%;
+    background-color: rgba(12, 18, 24, 0.75);
+    color: #FFFFFF;
+    font-size: 1.125rem;
+    line-height: 1;
+}
+
+.im-modal-close:hover,
+.im-modal-close:focus-visible {
+    background-color: #1F6A9C;
+}
+
+.im-modal-close:focus-visible {
+    outline: 2px solid #FFFFFF;
+    outline-offset: 2px;
+}
